@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "voidscope",
+  "version": "${version}",
+  "name": "VoidScope",
+  "description": "Mod client: ESP người chơi, ESP rương/hopper/đe, phát hiện chunk đáng ngờ (stash/farm finder) với giao diện riêng.",
+  "authors": [
+    { "name": "Pitaya-real", "contact": { "homepage": "https://github.com/Pitaya-real" } }
+  ],
+  "contact": {
+    "homepage": "https://github.com/Pitaya-real/voidscope",
+    "sources": "https://github.com/Pitaya-real/voidscope",
+    "issues": "https://github.com/Pitaya-real/voidscope/issues"
+  },
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": { "client": ["com.voidscope.VoidScopeClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
