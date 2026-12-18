@@ -1,8 +1,0 @@
-{
-  "required": false,
-  "minVersion": "0.8",
-  "package": "com.voidscope.mixin",
-  "compatibilityLevel": "JAVA_21",
-  "client": ["CameraMixin", "EntityMixin"],
-  "injectors": { "defaultRequire": 0 }
-}
